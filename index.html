@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎀 English Wajib Study Guide — Unit 1 & Unit 2 | Syareski Amelia Ilham</title>
+  <style>
+    :root {
+      --primary: #9d174d;
+      --primary-mid: #db2777;
+      --primary-soft: #f472b6;
+      --accent: #fce7f3;
+      --bg: #fff5f7;
+      --card: #ffffff;
+      --text: #2d1a22;
+      --muted: #7a5c68;
+      --border: #fbcfe8;
+      --success: #15803d;
+      --danger: #be123c;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg);
+      background-image: radial-gradient(#fbcfe8 1px, transparent 1px);
+      background-size: 22px 22px;
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    nav {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 2px dashed var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 15px rgba(157, 23, 77, 0.06);
+    }
+
+    .nav-container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0.85rem 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .brand span {
+      color: var(--primary-mid);
+      font-weight: 600;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .nav-btn {
+      background: var(--accent);
+      color: var(--primary);
+      border: 1px solid var(--border);
+      padding: 0.5rem 1rem;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 0.88rem;
+      font-weight: 700;
+      transition: all 0.2s ease;
+    }
+
+    .nav-btn:hover,
+    .nav-btn.active {
+      background: var(--primary-mid);
+      color: #ffffff;
+      border-color: var(--primary-mid);
+      box-shadow: 0 3px 10px rgba(219, 39, 119, 0.25);
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 50%, #fbcfe8 100%);
+      border-bottom: 2px dashed #f9a8d4;
+      padding: 3rem 1.25rem;
+      text-align: center;
+    }
+
+    .hero-inner {
+      max-width: 850px;
+      margin: 0 auto;
+      background: rgba(255, 255, 255, 0.9);
+      border: 2px solid #f9a8d4;
+      border-radius: 24px;
+      padding: 2rem 1.5rem;
+      box-shadow: 0 10px 25px rgba(157, 23, 77, 0.08);
+    }
+
+    .ribbon-divider {
+      font-size: 1.3rem;
+      letter-spacing: 5px;
+      margin-bottom: 0.5rem;
+      color: var(--primary-mid);
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--primary-mid);
+      color: #fff;
+      padding: 0.35rem 1rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 0.85rem;
+    }
+
+    .hero h1 {
+      font-size: 2.1rem;
+      color: var(--primary);
+      margin-bottom: 0.65rem;
+      line-height: 1.25;
+    }
+
+    .hero p {
+      font-size: 1rem;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+      max-width: 650px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .student-card {
+      background: #fff5f7;
+      border: 1.5px dashed #f472b6;
+      border-radius: 16px;
+      padding: 1.1rem 1.4rem;
+      display: inline-grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 1rem;
+      text-align: left;
+      width: 100%;
+      max-width: 740px;
+    }
+
+    .student-card div small {
+      display: block;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--primary-mid);
+      font-weight: 700;
+    }
+
+    .student-card div strong {
+      font-size: 0.98rem;
+      color: var(--primary);
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 2rem auto;
+      padding: 0 1.25rem;
+    }
+
+    .tab-section {
+      display: none;
+      animation: fadeIn 0.25s ease;
+    }
+
+    .tab-section.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .section-header {
+      background: #fff;
+      border: 1.5px solid var(--border);
+      border-left: 6px solid var(--primary-mid);
+      border-radius: 16px;
+      padding: 1.15rem 1.35rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 3px 10px rgba(157, 23, 77, 0.04);
+    }
+
+    .section-header h2 {
+      font-size: 1.65rem;
+      color: var(--primary);
+    }
+
+    .section-header p {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 4px 12px rgba(157, 23, 77, 0.04);
+    }
+
+    .card h3 {
+      color: var(--primary);
+      font-size: 1.25rem;
+      margin-bottom: 0.85rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1.5px dashed var(--border);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .overview-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .overview-box {
+      background: #fff5f7;
+      border: 1px solid var(--border);
+      padding: 1rem 1.15rem;
+      border-radius: 14px;
+    }
+
+    .overview-box h4 {
+      color: var(--primary-mid);
+      margin-bottom: 0.35rem;
+      font-size: 0.96rem;
+    }
+
+    .grammar-item {
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 1.25rem;
+      margin-bottom: 1.25rem;
+      background: #fffafc;
+    }
+
+    .grammar-title {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 0.45rem;
+    }
+
+    .rule-text {
+      color: var(--text);
+      margin-bottom: 0.9rem;
+      font-size: 0.95rem;
+    }
+
+    .formula-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.7rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .formula-box {
+      background: #fdf2f8;
+      border: 1px solid #f9a8d4;
+      border-left: 4px solid var(--primary-mid);
+      padding: 0.65rem 0.9rem;
+      border-radius: 10px;
+      font-size: 0.88rem;
+    }
+
+    .formula-box strong {
+      color: var(--primary);
+      display: block;
+      margin-bottom: 0.2rem;
+    }
+
+    .time-markers {
+      background: #fff1f2;
+      border: 1px dashed #fb7185;
+      padding: 0.6rem 0.9rem;
+      border-radius: 10px;
+      font-size: 0.88rem;
+      margin-bottom: 0.9rem;
+      color: #881337;
+    }
+
+    .examples-list {
+      padding-left: 1.25rem;
+      font-size: 0.94rem;
+    }
+
+    .examples-list li {
+      margin-bottom: 0.4rem;
+    }
+
+    .tag-type {
+      font-weight: 800;
+      color: var(--primary-mid);
+      margin-right: 4px;
+    }
+
+    .table-responsive {
+      overflow-x: auto;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+
+    th, td {
+      padding: 0.8rem 0.95rem;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: #fce7f3;
+      color: var(--primary);
+      font-weight: 800;
+    }
+
+    tr:nth-child(even) {
+      background: #fff9fb;
+    }
+
+    tr:hover {
+      background: #fdf2f8;
+    }
+
+    .vocab-word {
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .quiz-item {
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 1.2rem;
+      margin-bottom: 1.1rem;
+      background: #fff;
+    }
+
+    .quiz-unit-tag {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      background: #fce7f3;
+      color: var(--primary);
+      margin-bottom: 0.5rem;
+    }
+
+    .quiz-question {
+      font-weight: 700;
+      margin-bottom: 0.8rem;
+      font-size: 1rem;
+      color: var(--text);
+    }
+
+    .quiz-options label {
+      display: block;
+      padding: 0.6rem 0.9rem;
+      margin-bottom: 0.45rem;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.15s;
+      font-size: 0.94rem;
+      background: #fffcfd;
+    }
+
+    .quiz-options label:hover {
+      background: #fdf2f8;
+      border-color: var(--primary-soft);
+    }
+
+    .quiz-options input {
+      margin-right: 0.6rem;
+      accent-color: var(--primary-mid);
+    }
+
+    .feedback {
+      margin-top: 0.65rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+      display: none;
+      padding: 0.6rem 0.85rem;
+      border-radius: 10px;
+    }
+
+    .feedback.correct {
+      display: block;
+      background: #dcfce7;
+      color: var(--success);
+      border: 1px solid #86efac;
+    }
+
+    .feedback.wrong {
+      display: block;
+      background: #ffe4e6;
+      color: var(--danger);
+      border: 1px solid #fda4af;
+    }
+
+    .quiz-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+      margin-top: 1.25rem;
+    }
+
+    .btn-primary {
+      background: var(--primary-mid);
+      color: #fff;
+      border: none;
+      padding: 0.75rem 1.5rem;
+      border-radius: 999px;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 0.95rem;
+      box-shadow: 0 4px 12px rgba(219, 39, 119, 0.25);
+      transition: transform 0.15s, background 0.2s;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background: #fce7f3;
+      color: var(--primary);
